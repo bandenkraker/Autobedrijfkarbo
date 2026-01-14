@@ -1,0 +1,64 @@
+{
+  "Hero": {
+    "title": "Find Your Perfect Car at Karbo Cars",
+    "subtitle": "Reliable used cars at a fair price. Discover our selection.",
+    "cta": "View Selection"
+  },
+  "FeaturedCars": {
+    "title": "Featured Used Cars"
+  },
+  "Promises": {
+    "title": "Our Promises",
+    "quality_title": "Quality & Warranty",
+    "quality_desc": "Every car is thoroughly inspected and delivered with a BOVAG warranty.",
+    "service_title": "Complete Service",
+    "service_desc": "From purchase and financing to maintenance and MOT, we arrange it all.",
+    "trade_in_title": "Fair Trade-in",
+    "trade_in_desc": "Get a fair and transparent price for your current car."
+  },
+  "Testimonials": {
+    "title": "What Our Customers Say",
+    "quote1": "Great service and bought a beautiful car. Very satisfied!",
+    "author1": "The de Vries Family",
+    "role1": "Buyer Volkswagen Polo",
+    "quote2": "Honest advice and got a good price for my old car. Excellent!",
+    "author2": "Mark Jansen",
+    "role2": "Seller Audi A3",
+    "quote3": "Helped quickly and professionally with a repair. My car drives like new again.",
+    "author3": "Sophie Bakker",
+    "role3": "Maintenance Customer"
+  },
+  "About": {
+    "title": "Driven by a Passion for Cars",
+    "intro": "Karbo Cars is more than just a dealership; it's a family business built on a foundation of trust, quality, and a deep-rooted passion for cars.",
+    "team_title": "Our Team, Our Strength",
+    "team_content": "Led by founder Henk Karbo, a car enthusiast at heart, our team of experienced mechanics and sales advisors is ready to assist you every day. We combine technical expertise with a personal approach because we believe buying a car should be a special experience.",
+    "team_image_alt": "The team of Karbo Cars in the workshop",
+    "values_title": "Our Core Values",
+    "value1_title": "Reliability",
+    "value1_desc": "Every used car is carefully selected and technically inspected. You can count on a safe and reliable vehicle.",
+    "value2_title": "Transparency",
+    "value2_desc": "We believe in fair prices and clear communication. No surprises, just a straightforward and honest offer.",
+    "value3_title": "Customer Satisfaction",
+    "value3_desc": "Your satisfaction is our motivation. We take the time to help you find the perfect car that fits your needs."
+  },
+  "Services": {
+    "title": "Our Services",
+    "subtitle": "From purchase to maintenance, we offer a complete service for you and your car.",
+    "sell_title": "Used Car Sales",
+    "sell_desc": "Discover our carefully selected range of reliable used cars. Every car is technically inspected and ready for the road.",
+    "sell_cta": "View our selection",
+    "purchase_title": "Purchase & Trade-in",
+    "purchase_desc": "Sell your current car to us for a fair, market-competitive price. We offer a fast and transparent valuation.",
+    "purchase_cta": "Value my car",
+    "maintenance_title": "Maintenance & MOT",
+    "maintenance_desc": "Our experienced mechanics are ready for all maintenance, repairs, and the annual MOT inspection of your car.",
+    "maintenance_cta": "Schedule an appointment",
+    "financing_title": "Custom Financing",
+    "financing_desc": "We are happy to help you with a suitable financing plan for your new car. Ask about the flexible options.",
+    "financing_cta": "More information",
+    "warranty_title": "Warranty & Security",
+    "warranty_desc": "Buy with confidence. Many of our cars come with a BOVAG warranty for extra peace of mind.",
+    "warranty_cta": "Read about warranty"
+  }
+}

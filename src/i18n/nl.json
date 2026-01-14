@@ -1,0 +1,64 @@
+{
+  "Hero": {
+    "title": "Vind uw perfecte auto bij Autobedrijf Karbo",
+    "subtitle": "Betrouwbare occasions voor een eerlijke prijs. Ontdek ons aanbod.",
+    "cta": "Bekijk aanbod"
+  },
+  "FeaturedCars": {
+    "title": "Uitgelichte Occasions"
+  },
+  "Promises": {
+    "title": "Onze Beloftes",
+    "quality_title": "Kwaliteit & Garantie",
+    "quality_desc": "Elke auto wordt grondig geïnspecteerd en geleverd met BOVAG-garantie.",
+    "service_title": "Complete Service",
+    "service_desc": "Van aankoop en financiering tot onderhoud en APK, wij regelen het.",
+    "trade_in_title": "Eerlijke Inruil",
+    "trade_in_desc": "Krijg een eerlijke en transparante prijs voor uw huidige auto."
+  },
+  "Testimonials": {
+    "title": "Wat onze klanten zeggen",
+    "quote1": "Geweldige service en een prachtige auto gekocht. Zeer tevreden!",
+    "author1": "Familie de Vries",
+    "role1": "Koper Volkswagen Polo",
+    "quote2": "Eerlijk advies en een goede prijs voor mijn oude auto gekregen. Top!",
+    "author2": "Mark Jansen",
+    "role2": "Verkoper Audi A3",
+    "quote3": "Snel en vakkundig geholpen met een reparatie. Mijn auto rijdt weer als nieuw.",
+    "author3": "Sophie Bakker",
+    "role3": "Klant onderhoud"
+  },
+  "About": {
+    "title": "Gedreven door Passie voor Auto's",
+    "intro": "Autobedrijf Karbo is meer dan alleen een dealer; het is een familiebedrijf gebouwd op een fundament van vertrouwen, kwaliteit en een diepgewortelde passie voor auto's.",
+    "team_title": "Ons Team, Onze Kracht",
+    "team_content": "Onder leiding van oprichter Henk Karbo, een autoliefhebber in hart en nieren, staat ons team van ervaren monteurs en verkoopadviseurs elke dag voor u klaar. Wij combineren technische expertise met een persoonlijke benadering, omdat we geloven dat het kopen van een auto een bijzondere ervaring moet zijn.",
+    "team_image_alt": "Het team van Autobedrijf Karbo in de werkplaats",
+    "values_title": "Onze Kernwaarden",
+    "value1_title": "Betrouwbaarheid",
+    "value1_desc": "Elke occasion wordt zorgvuldig geselecteerd en technisch geïnspecteerd. U kunt rekenen op een veilige en betrouwbare auto.",
+    "value2_title": "Transparantie",
+    "value2_desc": "Wij geloven in eerlijke prijzen en duidelijke communicatie. Geen verrassingen, alleen een helder en eerlijk aanbod.",
+    "value3_title": "Klanttevredenheid",
+    "value3_desc": "Uw tevredenheid is onze drijfveer. We nemen de tijd om u te helpen de perfecte auto te vinden die bij uw wensen past."
+  },
+  "Services": {
+    "title": "Onze Diensten",
+    "subtitle": "Van aankoop tot onderhoud, wij bieden een complete service voor u en uw auto.",
+    "sell_title": "Verkoop van Occasions",
+    "sell_desc": "Ontdek ons zorgvuldig geselecteerde aanbod van betrouwbare occasions. Elke auto is technisch gekeurd en klaar voor de weg.",
+    "sell_cta": "Bekijk ons aanbod",
+    "purchase_title": "Inkoop & Inruil",
+    "purchase_desc": "Verkoop uw huidige auto aan ons voor een eerlijke, marktconforme prijs. Wij bieden een snelle en transparante taxatie.",
+    "purchase_cta": "Taxeer mijn auto",
+    "maintenance_title": "Onderhoud & APK",
+    "maintenance_desc": "Onze ervaren monteurs staan klaar voor al het onderhoud, reparaties en de jaarlijkse APK-keuring van uw auto.",
+    "maintenance_cta": "Plan een afspraak",
+    "financing_title": "Financiering op Maat",
+    "financing_desc": "Wij helpen u graag met een passende financiering voor uw nieuwe auto. Vraag naar de flexibele mogelijkheden.",
+    "financing_cta": "Meer informatie",
+    "warranty_title": "Garantie & Zekerheid",
+    "warranty_desc": "Koop met vertrouwen. Veel van onze auto's worden geleverd met BOVAG-garantie voor extra zekerheid.",
+    "warranty_cta": "Lees over garantie"
+  }
+}
